@@ -10,3 +10,4 @@ cpu_cores = 2.0
 [runtime.container]
 image = "Dockerfile"
 port = 5678
+public_paths = ["/*"]
