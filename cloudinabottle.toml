@@ -1,3 +1,4 @@
+[app]
 name = "n8n"
 
 [build]
