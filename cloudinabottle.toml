@@ -3,6 +3,10 @@ name = "n8n"
 version = "0.1.0"
 description = "n8n workflow automation"
 
+[resources]
+memory_mb = 10240
+cpu_cores = 2.0
+
 [runtime.container]
 image = "Dockerfile"
 port = 5678
