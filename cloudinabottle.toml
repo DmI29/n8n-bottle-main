@@ -1,0 +1,11 @@
+name = "n8n"
+
+[build]
+dockerfile = "Dockerfile"
+
+[run]
+port = 5678
+
+[[volumes]]
+source = "n8n-data"
+target = "/home/node/.n8n"
