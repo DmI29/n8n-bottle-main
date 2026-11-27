@@ -1,12 +1,8 @@
 [app]
 name = "n8n"
+version = "0.1.0"
+description = "n8n workflow automation"
 
-[build]
-dockerfile = "Dockerfile"
-
-[run]
+[runtime.container]
+image = "Dockerfile"
 port = 5678
-
-[[volumes]]
-source = "n8n-data"
-target = "/home/node/.n8n"
